@@ -82,3 +82,6 @@ Add an item to any file in `cases/`:
 
 Vicente Fernández Pérez — CompTIA Security+ · IBM AI Engineering · AI Agents & Agentic Design
 Patterns (DeepLearning.AI). Native Spanish (Spain), English C1.
+
+Personal project, built on my own during 2026 alongside my training and published here in
+December 2026 together with the rest of my portfolio.
